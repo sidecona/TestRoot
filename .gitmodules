@@ -1,3 +1,6 @@
 [submodule "platform/TestA"]
 	path = platform/TestA
 	url = git@github.com:sidecona/TestA.git
+[submodule "platform/TestB"]
+	path = platform/TestB
+	url = git@github.com:sidecona/TestB.git
